@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sherlock — Candidate Identification Demo</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #0f1117;
+    color: #e6e6e6;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  .subtitle { color: #9aa0ab; margin-bottom: 24px; font-size: 14px; }
+  .controls { margin-bottom: 20px; }
+  button {
+    background: #4f7cff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 8px;
+  }
+  button:disabled { background: #333; cursor: not-allowed; }
+  .event-log {
+    font-size: 13px;
+    color: #9aa0ab;
+    margin-bottom: 24px;
+    padding: 10px 14px;
+    background: #1a1d27;
+    border-radius: 6px;
+    min-height: 20px;
+  }
+  .participant-row {
+    margin-bottom: 16px;
+    padding: 14px;
+    background: #1a1d27;
+    border-radius: 8px;
+    border-left: 4px solid #333;
+    transition: border-color 0.3s;
+  }
+  .participant-row.top-pick { border-left-color: #4f7cff; }
+  .participant-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .participant-name { font-weight: 600; font-size: 15px; }
+  .confidence-value { font-weight: 700; font-size: 16px; }
+  .bar-track {
+    background: #2a2e3a;
+    border-radius: 4px;
+    height: 10px;
+    overflow: hidden;
+    margin-bottom: 8px;
+  }
+  .bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4f7cff, #7aa0ff);
+    transition: width 0.4s ease;
+  }
+  .reasons {
+    font-size: 12px;
+    color: #9aa0ab;
+    line-height: 1.5;
+  }
+  .reasons div { margin-bottom: 2px; }
+  .final-answer {
+    margin-top: 24px;
+    padding: 14px;
+    background: #16301f;
+    border: 1px solid #2a5c3a;
+    border-radius: 8px;
+    font-size: 14px;
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<h1>Sherlock — Live Candidate Identification</h1>
+<div class="subtitle">Stepping through a simulated interview meeting, event by event</div>
+
+<div class="controls">
+  <button id="nextBtn" onclick="stepForward()">Next Event ▶</button>
+  <button id="resetBtn" onclick="reset()">Reset ⟲</button>
+</div>
+
+<div class="event-log" id="eventLog">Click "Next Event" to begin replaying the meeting...</div>
+
+<div id="participants"></div>
+
+<div class="final-answer" id="finalAnswer"></div>
+
+<script>
+let data = null;
+let currentIndex = -1;
+
+async function loadData() {
+  const res = await fetch('demo_history.json');
+  data = await res.json();
+}
+
+function reset() {
+  currentIndex = -1;
+  document.getElementById('eventLog').textContent = 'Click "Next Event" to begin replaying the meeting...';
+  document.getElementById('participants').innerHTML = '';
+  document.getElementById('finalAnswer').style.display = 'none';
+  document.getElementById('nextBtn').disabled = false;
+}
+
+function stepForward() {
+  if (!data) return;
+  currentIndex++;
+  if (currentIndex >= data.history.length) {
+    document.getElementById('nextBtn').disabled = true;
+    return;
+  }
+  render();
+}
+
+function render() {
+  const snapshot = data.history[currentIndex];
+  const time = snapshot.time.split('T')[1].replace('Z', '');
+  const eventDesc = describeEvent(snapshot);
+  document.getElementById('eventLog').textContent = `[${time}]  ${eventDesc}`;
+
+  const container = document.getElementById('participants');
+  container.innerHTML = '';
+
+  if (!snapshot.ranking || snapshot.ranking.length === 0) {
+    container.innerHTML = '<div class="reasons">No confidence data yet — waiting for speaking or transcript events...</div>';
+    return;
+  }
+
+  snapshot.ranking.forEach((r, i) => {
+    const info = data.display_info[r.participant_id] || {};
+    const row = document.createElement('div');
+    row.className = 'participant-row' + (i === 0 ? ' top-pick' : '');
+
+    const reasonsHtml = (r.top_reasons || []).map(reason => `<div>• ${reason}</div>`).join('');
+
+    row.innerHTML = `
+      <div class="participant-header">
+        <span class="participant-name">${info.display_name || r.participant_id} ${i === 0 ? '👑' : ''}</span>
+        <span class="confidence-value">${r.confidence_percent}%</span>
+      </div>
+      <div class="bar-track"><div class="bar-fill" style="width:${r.confidence_percent}%"></div></div>
+      <div class="reasons">${reasonsHtml}</div>
+    `;
+    container.appendChild(row);
+  });
+
+  // Show final answer box on the last event
+  if (currentIndex === data.history.length - 1) {
+    const top = snapshot.ranking[0];
+    const info = data.display_info[top.participant_id] || {};
+    const box = document.getElementById('finalAnswer');
+    box.style.display = 'block';
+    box.innerHTML = `<strong>Final identification:</strong> ${info.display_name} — ${top.confidence_percent}% confidence.
+      Actual role (answer key, for testing only): <strong>${info.actual_role}</strong>`;
+  }
+}
+
+function describeEvent(snapshot) {
+  const info = data.display_info[snapshot.triggering_participant] || {};
+  const name = info.display_name || snapshot.triggering_participant || '';
+  const eventMap = {
+    join: `${name} joined the meeting`,
+    leave: `${name} left the meeting`,
+    speaking: `${name} spoke`,
+    transcript: `${name}'s speech was transcribed`,
+    screen_share_start: `${name} started sharing their screen`,
+    screen_share_end: `${name} stopped sharing their screen`,
+  };
+  return eventMap[snapshot.triggering_event] || snapshot.triggering_event;
+}
+
+loadData();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,3129 @@
+{
+  "display_info": {
+    "p1": {
+      "display_name": "Sak_S",
+      "actual_role": "candidate"
+    },
+    "p2": {
+      "display_name": "Rohan Mehta",
+      "actual_role": "interviewer"
+    },
+    "p3": {
+      "display_name": "Priya K.",
+      "actual_role": "interviewer"
+    },
+    "p4": {
+      "display_name": "MacBook Pro",
+      "actual_role": "silent_observer"
+    }
+  },
+  "history": [
+    {
+      "time": "2026-07-08T14:58:10Z",
+      "triggering_event": "join",
+      "triggering_participant": "p2",
+      "ranking": []
+    },
+    {
+      "time": "2026-07-08T14:59:02Z",
+      "triggering_event": "join",
+      "triggering_participant": "p3",
+      "ranking": []
+    },
+    {
+      "time": "2026-07-08T15:00:15Z",
+      "triggering_event": "join",
+      "triggering_participant": "p1",
+      "ranking": []
+    },
+    {
+      "time": "2026-07-08T15:00:40Z",
+      "triggering_event": "join",
+      "triggering_participant": "p4",
+      "ranking": []
+    },
+    {
+      "time": "2026-07-08T15:01:00Z",
+      "triggering_event": "speaking",
+      "triggering_participant": "p2",
+      "ranking": [
+        {
+          "confidence_percent": 93.8,
+          "raw_score": 2.71,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "display name similarity to candidate name supports this being the candidate (contribution: +0.21)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 4.5,
+          "raw_score": -3.06,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:01:00Z",
+      "triggering_event": "transcript",
+      "triggering_participant": "p2",
+      "ranking": [
+        {
+          "confidence_percent": 93.8,
+          "raw_score": 2.71,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "display name similarity to candidate name supports this being the candidate (contribution: +0.21)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:01:10Z",
+      "triggering_event": "speaking",
+      "triggering_participant": "p1",
+      "ranking": [
+        {
+          "confidence_percent": 96.9,
+          "raw_score": 3.43,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)",
+            "display name similarity to candidate name supports this being the candidate (contribution: +0.21)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:01:10Z",
+      "triggering_event": "transcript",
+      "triggering_participant": "p1",
+      "ranking": [
+        {
+          "confidence_percent": 98.5,
+          "raw_score": 4.18,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:02:00Z",
+      "triggering_event": "speaking",
+      "triggering_participant": "p3",
+      "ranking": [
+        {
+          "confidence_percent": 98.5,
+          "raw_score": 4.18,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 36.4,
+          "raw_score": -0.56,
+          "contributions": [
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:02:00Z",
+      "triggering_event": "transcript",
+      "triggering_participant": "p3",
+      "ranking": [
+        {
+          "confidence_percent": 98.5,
+          "raw_score": 4.18,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:02:08Z",
+      "triggering_event": "speaking",
+      "triggering_participant": "p1",
+      "ranking": [
+        {
+          "confidence_percent": 98.5,
+          "raw_score": 4.18,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:02:08Z",
+      "triggering_event": "transcript",
+      "triggering_participant": "p1",
+      "ranking": [
+        {
+          "confidence_percent": 98.5,
+          "raw_score": 4.18,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:03:30Z",
+      "triggering_event": "screen_share_start",
+      "triggering_participant": "p1",
+      "ranking": [
+        {
+          "confidence_percent": 98.6,
+          "raw_score": 4.28,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.2,
+              "weight": 0.5,
+              "weighted_contribution": 0.1,
+              "explanation": "screen sharing activity"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:03:35Z",
+      "triggering_event": "transcript",
+      "triggering_participant": "p2",
+      "ranking": [
+        {
+          "confidence_percent": 98.6,
+          "raw_score": 4.28,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.2,
+              "weight": 0.5,
+              "weighted_contribution": 0.1,
+              "explanation": "screen sharing activity"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:07:00Z",
+      "triggering_event": "leave",
+      "triggering_participant": "p4",
+      "ranking": [
+        {
+          "confidence_percent": 98.6,
+          "raw_score": 4.28,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.2,
+              "weight": 0.5,
+              "weighted_contribution": 0.1,
+              "explanation": "screen sharing activity"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:08:00Z",
+      "triggering_event": "speaking",
+      "triggering_participant": "p3",
+      "ranking": [
+        {
+          "confidence_percent": 98.6,
+          "raw_score": 4.28,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.2,
+              "weight": 0.5,
+              "weighted_contribution": 0.1,
+              "explanation": "screen sharing activity"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:08:00Z",
+      "triggering_event": "transcript",
+      "triggering_participant": "p3",
+      "ranking": [
+        {
+          "confidence_percent": 98.6,
+          "raw_score": 4.28,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.2,
+              "weight": 0.5,
+              "weighted_contribution": 0.1,
+              "explanation": "screen sharing activity"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    },
+    {
+      "time": "2026-07-08T15:08:10Z",
+      "triggering_event": "screen_share_end",
+      "triggering_participant": "p1",
+      "ranking": [
+        {
+          "confidence_percent": 98.6,
+          "raw_score": 4.28,
+          "contributions": [
+            {
+              "signal": "email_match",
+              "score": 1.0,
+              "weight": 2.5,
+              "weighted_contribution": 2.5,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.5,
+              "weight": 1.5,
+              "weighted_contribution": 0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.6,
+              "weight": 1.2,
+              "weighted_contribution": 0.72,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.21,
+              "weight": 1.0,
+              "weighted_contribution": 0.21,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.2,
+              "weight": 0.5,
+              "weighted_contribution": 0.1,
+              "explanation": "screen sharing activity"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            }
+          ],
+          "top_reasons": [
+            "login email match with candidate's email supports this being the candidate (contribution: +2.50)",
+            "content of what they said (question vs. answer style) supports this being the candidate (contribution: +0.75)",
+            "speaking turn length pattern supports this being the candidate (contribution: +0.72)"
+          ],
+          "participant_id": "p1"
+        },
+        {
+          "confidence_percent": 45.0,
+          "raw_score": -0.2,
+          "contributions": [
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": 0.0,
+              "weight": 1.2,
+              "weighted_contribution": 0.0,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "transcript_content",
+              "score": 0.0,
+              "weight": 1.5,
+              "weighted_contribution": 0.0,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p4"
+        },
+        {
+          "confidence_percent": 21.2,
+          "raw_score": -1.31,
+          "contributions": [
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": -0.2,
+              "weight": 1.0,
+              "weighted_contribution": -0.2,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "email_match",
+              "score": 0.0,
+              "weight": 2.5,
+              "weighted_contribution": 0.0,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "interviewer_elimination",
+              "score": 0.0,
+              "weight": 2.0,
+              "weighted_contribution": 0.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)",
+            "speaking turn length pattern argues against this being the candidate (contribution: -0.36)",
+            "display name similarity to candidate name argues against this being the candidate (contribution: -0.20)"
+          ],
+          "participant_id": "p3"
+        },
+        {
+          "confidence_percent": 2.2,
+          "raw_score": -3.81,
+          "contributions": [
+            {
+              "signal": "interviewer_elimination",
+              "score": -1.0,
+              "weight": 2.0,
+              "weighted_contribution": -2.0,
+              "explanation": "match against known interviewer list"
+            },
+            {
+              "signal": "email_match",
+              "score": -0.3,
+              "weight": 2.5,
+              "weighted_contribution": -0.75,
+              "explanation": "login email match with candidate's email"
+            },
+            {
+              "signal": "transcript_content",
+              "score": -0.5,
+              "weight": 1.5,
+              "weighted_contribution": -0.75,
+              "explanation": "content of what they said (question vs. answer style)"
+            },
+            {
+              "signal": "speaking_pattern",
+              "score": -0.3,
+              "weight": 1.2,
+              "weighted_contribution": -0.36,
+              "explanation": "speaking turn length pattern"
+            },
+            {
+              "signal": "name_similarity",
+              "score": 0.05,
+              "weight": 1.0,
+              "weighted_contribution": 0.05,
+              "explanation": "display name similarity to candidate name"
+            },
+            {
+              "signal": "screen_share",
+              "score": 0.0,
+              "weight": 0.5,
+              "weighted_contribution": 0.0,
+              "explanation": "screen sharing activity"
+            }
+          ],
+          "top_reasons": [
+            "match against known interviewer list argues against this being the candidate (contribution: -2.00)",
+            "login email match with candidate's email argues against this being the candidate (contribution: -0.75)",
+            "content of what they said (question vs. answer style) argues against this being the candidate (contribution: -0.75)"
+          ],
+          "participant_id": "p2"
+        }
+      ]
+    }
+  ]
+}

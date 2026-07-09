@@ -1,0 +1,71 @@
+{
+  "_comment_": "This file simulates what a real Zoom/Meet/Teams API would send during a live interview. The 'role' field inside participants is a SECRET ANSWER KEY for testing only - the real detection system must NOT be given this field. It exists only so we can check whether our system guessed correctly.",
+
+  "external_metadata": {
+    "candidate_name": "Sakshi Sharma",
+    "candidate_email": "sakshi.sharma@gmail.com",
+    "interviewer_names": ["Rohan Mehta", "Priya Kapoor"],
+    "interviewer_emails": ["rohan.mehta@sherlock.sh", "priya.kapoor@sherlock.sh"],
+    "scheduled_start_time": "2026-07-08T15:00:00Z"
+  },
+
+  "participants": [
+    {
+      "participant_id": "p1",
+      "display_name": "Sak_S",
+      "email": "sakshi.sharma@gmail.com",
+      "webcam_on": true,
+      "role_ANSWER_KEY_ONLY": "candidate"
+    },
+    {
+      "participant_id": "p2",
+      "display_name": "Rohan Mehta",
+      "email": "rohan.mehta@sherlock.sh",
+      "webcam_on": true,
+      "role_ANSWER_KEY_ONLY": "interviewer"
+    },
+    {
+      "participant_id": "p3",
+      "display_name": "Priya K.",
+      "email": null,
+      "webcam_on": true,
+      "role_ANSWER_KEY_ONLY": "interviewer"
+    },
+    {
+      "participant_id": "p4",
+      "display_name": "MacBook Pro",
+      "email": null,
+      "webcam_on": false,
+      "role_ANSWER_KEY_ONLY": "silent_observer"
+    }
+  ],
+
+  "timeline": [
+    { "time": "2026-07-08T14:58:10Z", "event": "join", "participant_id": "p2" },
+    { "time": "2026-07-08T14:59:02Z", "event": "join", "participant_id": "p3" },
+    { "time": "2026-07-08T15:00:15Z", "event": "join", "participant_id": "p1" },
+    { "time": "2026-07-08T15:00:40Z", "event": "join", "participant_id": "p4" },
+
+    { "time": "2026-07-08T15:01:00Z", "event": "speaking", "participant_id": "p2", "duration_seconds": 8 },
+    { "time": "2026-07-08T15:01:00Z", "event": "transcript", "participant_id": "p2", "text": "Hi Sakshi, thanks for joining. Can you start by walking us through your background?" },
+
+    { "time": "2026-07-08T15:01:10Z", "event": "speaking", "participant_id": "p1", "duration_seconds": 42 },
+    { "time": "2026-07-08T15:01:10Z", "event": "transcript", "participant_id": "p1", "text": "Sure! I'm a final year student working on ML projects, I recently built a diarization pipeline and I'm really interested in fraud detection systems like this one." },
+
+    { "time": "2026-07-08T15:02:00Z", "event": "speaking", "participant_id": "p3", "duration_seconds": 6 },
+    { "time": "2026-07-08T15:02:00Z", "event": "transcript", "participant_id": "p3", "text": "Great, and can you tell us about a challenging bug you debugged recently?" },
+
+    { "time": "2026-07-08T15:02:08Z", "event": "speaking", "participant_id": "p1", "duration_seconds": 55 },
+    { "time": "2026-07-08T15:02:08Z", "event": "transcript", "participant_id": "p1", "text": "Yes, there was an issue where speaker embeddings were drifting across files, so I had to rebuild the cross-file gallery matching logic to fix it." },
+
+    { "time": "2026-07-08T15:03:30Z", "event": "screen_share_start", "participant_id": "p1" },
+    { "time": "2026-07-08T15:03:35Z", "event": "transcript", "participant_id": "p2", "text": "Perfect, go ahead and share your screen and walk us through the code." },
+
+    { "time": "2026-07-08T15:07:00Z", "event": "leave", "participant_id": "p4" },
+
+    { "time": "2026-07-08T15:08:00Z", "event": "speaking", "participant_id": "p3", "duration_seconds": 5 },
+    { "time": "2026-07-08T15:08:00Z", "event": "transcript", "participant_id": "p3", "text": "That's clear, thank you." },
+
+    { "time": "2026-07-08T15:08:10Z", "event": "screen_share_end", "participant_id": "p1" }
+  ]
+}
